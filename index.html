@@ -26,6 +26,8 @@ h2{font-size:2rem;letter-spacing:-.5px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px}
 .card{border:1px solid var(--border);border-radius:14px;overflow:hidden;background:#fff}
 .ph{aspect-ratio:16/10;background:var(--light);display:flex;align-items:center;justify-content:center;color:#9aa5b5;font-size:.9rem;border-bottom:1px dashed var(--border)}
+.ph img{max-width:58%;max-height:78%;object-fit:contain;display:block}
+.ph.meuqr{background:#0a0a0f}
 .card div.t{padding:18px 20px}
 .card h3{font-size:1.05rem}
 .card p{color:var(--gray);font-size:.9rem}
@@ -43,11 +45,11 @@ footer a{color:#fff}
 </head>
 <body>
 <header><div class="wrap"><div class="logo">G<span>&amp;</span>G Software</div>
-<nav><a href="#sobre">Sobre</a><a href="#aplicativos">Aplicativos</a></nav></div></header>
+<nav><a href="#sobre">Sobre</a><a href="#aplicativos">Aplicativos</a><a href="#contato">Contato</a></nav></div></header>
 <div class="hero"><div class="wrap">
-<h1>Soluções que simplificam o dia a dia.</h1>
+<h1>Software que simplifica o dia a dia.</h1>
 <p>A G&amp;G Software cria softwares com o objetivo de facilitar a vida de outras empresas e pessoas, com praticidade nas ferramentas e no trabalho.</p>
-</div></div>
+<a class="btn" href="#contato">Fale conosco</a></div></div>
 <section id="sobre" class="about"><div class="wrap">
 <h2>Desenvolvimento de software e aplicativos</h2>
 <p class="sub">Tecnologia pensada para resolver problemas reais, de forma simples.</p>
@@ -58,14 +60,14 @@ footer a{color:#fff}
 </div></div></section>
 <section id="aplicativos"><div class="wrap">
 <h2>Nossos aplicativos</h2>
-<p class="sub">Em breve, conheça aqui as soluções da G&amp;G Software.</p>
+<p class="sub">Soluções da G&amp;G Software para o dia a dia.</p>
 <div class="grid">
-<div class="card"><div class="ph">Imagem do aplicativo</div><div class="t"><h3>Em breve</h3><p>Novo aplicativo</p></div></div>
+<div class="card"><div class="ph meuqr"><img src="imagens/meuqr-logo.png" alt="meuQR"></div><div class="t"><h3>meuQR</h3><p>QR Code pessoal para cadastro rápido na recepção.</p></div></div>
 <div class="card"><div class="ph">Imagem do aplicativo</div><div class="t"><h3>Em breve</h3><p>Novo aplicativo</p></div></div>
 <div class="card"><div class="ph">Imagem do aplicativo</div><div class="t"><h3>Em breve</h3><p>Novo aplicativo</p></div></div>
 </div></div></section>
 <footer id="contato"><div class="wrap">
 <div><strong>G&amp;G SOFTWARE LTDA</strong><br>CNPJ: 69.743.825/0001-00</div>
-<div>© 2026 G&amp;G Software. Todos os direitos reservados.</div>
+<div>Contato: <a href="mailto:suporte@meuqr.app.br">suporte@meuqr.app.br</a><br>© 2026 G&amp;G Software. Todos os direitos reservados.</div>
 </div></footer>
 </body></html>
