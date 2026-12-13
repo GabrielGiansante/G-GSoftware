@@ -39,6 +39,10 @@ h2{font-size:2rem;letter-spacing:-.5px}
 .ph.meuqr .mq-dots{inset:0;opacity:.6;background-image:radial-gradient(circle at 18% 22%,rgb(34 211 238 / .12) 0 2px,transparent 2px),radial-gradient(circle at 22% 26%,rgb(167 139 250 / .08) 0 2px,transparent 2px),radial-gradient(circle at 26% 22%,rgb(34 211 238 / .1) 0 2px,transparent 2px),radial-gradient(circle at 82% 72%,rgb(217 70 239 / .1) 0 2px,transparent 2px),radial-gradient(circle at 78% 76%,rgb(167 139 250 / .12) 0 2px,transparent 2px),radial-gradient(circle at 86% 68%,rgb(34 211 238 / .06) 0 2px,transparent 2px);background-size:28px 28px}
 .ph.meuqr .mq-vig{inset:0;background:radial-gradient(ellipse 85% 80% at 50% 45%,transparent 30%,rgb(6 9 17 / .75) 100%)}
 .ph.meuqr .mq-fade{inset:0;background:linear-gradient(to bottom,rgba(2,6,23,.2),transparent,rgba(6,9,17,.8))}
+@keyframes meshDrift{0%,to{transform:translate(0)scale(1)}50%{transform:translate(12px,-8px)scale(1.04)}}
+.ph.meuqr .animate-mesh-drift{animation:14s ease-in-out infinite meshDrift}
+.ph.meuqr .animate-mesh-drift-slow{animation:20s ease-in-out infinite reverse meshDrift}
+.ph.meuqr .mq-qr{right:-8px;bottom:64px;width:96px;height:96px;color:rgb(232 121 249 / .07)}
 .ph.meuqr img{position:relative;z-index:1}
 .card div.t{padding:18px 20px}
 .card h3{font-size:1.05rem}
@@ -74,7 +78,7 @@ footer a{color:#fff}
 <h2>Nossos aplicativos</h2>
 <p class="sub">Soluções da G&amp;G Software para o dia a dia.</p>
 <div class="grid">
-<div class="card"><div class="ph meuqr"><div class="mq-bg" aria-hidden="true"><div class="mq-b1"></div><div class="mq-b2"></div><div class="mq-b3"></div><div class="mq-b4"></div><div class="mq-grid"></div><div class="mq-dots"></div><div class="mq-vig"></div><div class="mq-fade"></div></div><img src="imagens/meuqr-logo.png" alt="meuQR"></div><div class="t"><h3>meuQR</h3><p>QR Code pessoal para cadastro rápido na recepção.</p></div></div>
+<div class="card"><div class="ph meuqr"><div class="mq-bg" aria-hidden="true"><div class="mq-b1 animate-mesh-drift"></div><div class="mq-b2 animate-mesh-drift-slow"></div><div class="mq-b3 animate-mesh-drift"></div><div class="mq-b4 animate-mesh-drift-slow"></div><div class="mq-grid"></div><div class="mq-dots"></div><svg class="mq-qr" viewBox="0 0 84 84" fill="currentColor"><rect x="30" y="30" width="5" height="5" rx="0.5"></rect><rect x="36" y="36" width="5" height="5" rx="0.5"></rect><rect x="42" y="30" width="5" height="5" rx="0.5"></rect><rect x="48" y="42" width="5" height="5" rx="0.5"></rect><rect x="54" y="36" width="5" height="5" rx="0.5"></rect><rect x="60" y="48" width="5" height="5" rx="0.5"></rect><rect x="66" y="42" width="5" height="5" rx="0.5"></rect><rect x="72" y="54" width="5" height="5" rx="0.5"></rect><rect x="36" y="48" width="5" height="5" rx="0.5"></rect><rect x="48" y="54" width="5" height="5" rx="0.5"></rect><rect x="54" y="60" width="5" height="5" rx="0.5"></rect><rect x="60" y="66" width="5" height="5" rx="0.5"></rect><rect x="66" y="60" width="5" height="5" rx="0.5"></rect><rect x="72" y="66" width="5" height="5" rx="0.5"></rect><rect x="78" y="72" width="5" height="5" rx="0.5"></rect></svg><div class="mq-vig"></div><div class="mq-fade"></div></div><img src="imagens/meuqr-logo-transparente.png" alt="meuQR"></div><div class="t"><h3>meuQR</h3><p>QR Code pessoal para cadastro rápido na recepção.</p></div></div>
 <div class="card"><div class="ph">Imagem do aplicativo</div><div class="t"><h3>Em breve</h3><p>Novo aplicativo</p></div></div>
 <div class="card"><div class="ph">Imagem do aplicativo</div><div class="t"><h3>Em breve</h3><p>Novo aplicativo</p></div></div>
 </div></div></section>
